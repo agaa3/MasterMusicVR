@@ -31,6 +31,9 @@ TagManager:
   - SamplesInfoPanel
   - QDSUIToggleCheckboxRadio
   - QDSUIToggleThumbnail
+  - RehabHandLeft
+  - RehabHandRight
+  - RehabHand
   layers:
   - Default
   - TransparentFX

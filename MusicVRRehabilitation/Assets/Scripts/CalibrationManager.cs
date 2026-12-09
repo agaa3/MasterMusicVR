@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class CalibrationManager : MonoBehaviour
 {
+    public static CalibrationManager Instance;
+
     public Transform trackedHand; // Reference to the patient's paretic palm/wrist
 
     public float minX { get; private set; } // Leftmost reach boundary
